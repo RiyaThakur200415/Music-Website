@@ -1,0 +1,190 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family:'Poppins',sans-serif;
+background:#0f0f0f;
+color:white;
+}
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(0,0,0,0.7);
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+backdrop-filter:blur(10px);
+}
+.logo{
+font-size:28px;
+font-weight:700;
+color:#ff4ecd;
+}
+.nav-links{
+display:flex;
+gap:30px;
+}
+.nav-links a{
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+.nav-links a:hover{
+color:#ff4ecd;
+}
+.nav-icons{
+display:flex;
+gap:20px;
+}
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f');
+background-size:cover;
+background-position:center;
+}
+.hero-content h1{
+    font-size:90px;
+color:#ff4ecd;
+}
+.hero-content p{
+margin-top:20px;
+font-size:20px;
+}
+.hero-content button{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:30px;
+background:#ff4ecd;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+.hero-content button:hover{
+transform:translateY(-5px);
+}
+.section-title{
+text-align:center;
+font-size:45px;
+margin:80px 0 40px;
+color:#ff4ecd;
+}
+.song-container,
+.artist-container,
+.playlist-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+padding:0 8% 60px;
+}
+.song-card,
+.artist-card,
+.playlist-card{
+background:#1b1b1b;
+border-radius:20px;
+overflow:hidden;
+text-align:center;
+transition:0.4s;
+}
+.song-card:hover,
+.artist-card:hover,
+.playlist-card:hover{
+transform:translateY(-10px);
+}
+.song-card img,
+.artist-card img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+.song-card h3,
+.artist-card h3,
+.playlist-card h3{
+margin-top:20px;
+}
+.song-card p,
+.playlist-card p{
+margin:10px 0 20px;
+color:#bdbdbd;
+}
+.music-player{
+display:flex;
+justify-content:center;
+padding:60px 20px;
+}
+.player-card{
+width:350px;
+background:#1b1b1b;
+padding:30px;
+border-radius:25px;
+text-align:center;
+}
+.player-card img{
+width:100%;
+border-radius:20px;
+}
+.controls{
+margin-top:20px;
+display:flex;
+justify-content:center;
+gap:30px;
+font-size:24px;
+}
+.controls i{
+cursor:pointer;
+transition:0.3s;
+}
+.controls i:hover{
+color:#ff4ecd;
+}
+footer{
+background:black;
+text-align:center;
+padding:50px 20px;
+}
+.social-icons{
+margin-top:20px;
+display:flex;
+justify-content:center;
+gap:20px;
+}
+.social-icons i{
+font-size:22px;
+cursor:pointer;
+transition:0.3s;
+}
+.social-icons i:hover{
+color:#ff4ecd;
+}
+.copyright{
+margin-top:30px;
+color:#999;
+}
+@media(max-width:768px){
+.navbar{
+flex-direction:column;
+gap:20px;
+}
+.nav-links{
+flex-wrap:wrap;
+justify-content:center;
+}
+.hero-content h1{
+font-size:55px;
+}
+.hero-content p{
+font-size:16px;
+}
+}
