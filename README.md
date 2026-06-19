@@ -6,9 +6,11 @@ Musicify is a modern and responsive music streaming website built using HTML, CS
 
 ## 🌐 Live Demo
 
-Visit the website here:
+Add your GitHub Pages link here after deployment:
 
-:contentReference[oaicite:0]{index=0}
+```text
+https://riyathakur200415.github.io/Music-Website/
+```
 
 ---
 
